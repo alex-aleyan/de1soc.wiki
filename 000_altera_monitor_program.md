@@ -5,4 +5,15 @@
 1. Open a project in Altera Monitor Program: 
     1. Launch the Monitor Program: ```<UP Installation Dir>/bin/altera-monitor-program```
     1. ```File -> New Project```
-    1. 
+    1. Specify the project directory and name: \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/000.JPG)
+    1. Specify the platform: \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/001.JPG)
+    1. Specify **Getting Started** \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/002.JPG)
+    1. Specify **top file:** \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/003.JPG)
+    1. Specify system params: \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/004.JPG)
+    1. Specify program memory: \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/005.JPG)
