@@ -17,5 +17,7 @@
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/004.JPG)
     1. Specify program memory: \
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/005.JPG)
-    1. Compile and Load the program (if issues occur, play with the USB cable and board reset): \
+    1. Open the project: \
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/006.JPG)
+    1. Compile and Load the program (if issues occur, play with the USB cable and board reset): \
+        ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/007.jpg)
