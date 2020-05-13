@@ -19,5 +19,9 @@
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/005.JPG)
     1. Open the project: \
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/006.JPG)
-    1. Compile and Load the program (if issues occur, play with the USB cable and board reset, try Actions->Download System, Actions->Configure HPS): \
+    1. Compile and Load the program (if issues occur, skip this step and perform the step below): \
         ![](https://github.com/alex-aleyan/de1soc/blob/master/minimal/minimal_000/figures/007.jpg)
+    1.  If the above step does not work, perform:
+        1. Actions->Download System 
+        1. Actions->Configure HPS
+        1. Actions->Load
